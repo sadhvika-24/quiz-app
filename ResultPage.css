@@ -1,0 +1,12 @@
+/* ResultPage.css */
+.result-page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #fff8dc;
+}
+
+.result-item {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
